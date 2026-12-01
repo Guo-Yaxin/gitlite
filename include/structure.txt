@@ -1,0 +1,35 @@
+工作目录/
+├── a.txt
+├── b.txt
+├── .gitliteignore
+└── .gitlite/
+    ├── HEAD
+    ├── refs/
+    │   ├── heads/
+    │   │   ├── master
+    │   │   └── dev
+    │   ├── tags/
+    │   │   └── v1
+    │   └── remotes/
+    │       └── origin/
+    │           └── master
+    ├── objects/
+    │   ├── commits/
+    │   │   └── ab/
+    │   │       └── 剩余38位提交ID
+    │   └── blobs/
+    │       └── cd/
+    │           └── 剩余38位内容ID
+    ├── index
+    └── config
+
+index
+待添加文件数量
+每个待添加文件：
+    文件名字节数
+    文件名
+    blob ID
+待删除文件数量
+每个待删除文件：
+    文件名字节数
+    文件名

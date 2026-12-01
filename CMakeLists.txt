@@ -8,6 +8,14 @@ project(gitlite LANGUAGES CXX)
 # 2. 将 main.cpp 和所有需要的实现文件加入该目标；
 # 3. 自行设置所需的 C++ 标准、头文件目录和编译选项。
 
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(gitlite
+    main.cpp src/Commit.cpp src/GitliteException.cpp src/Repository.cpp src/SomeObj.cpp src/Utils.cpp src/Index.cpp src/IgnoreRules.cpp
+)
+
 
 # ==================== ACMOJ 配置（请勿删除）====================
 # ACMOJ 的 Git 评测会从仓库根目录读取名为 code 的编译产物。
